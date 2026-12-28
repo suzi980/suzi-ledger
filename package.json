@@ -1,0 +1,14 @@
+{
+  "name": "suzi-ledger",
+  "version": "2.23.2",
+  "private": true,
+  "type": "module",
+  "description": "Local-first, privacy-focused Chinese bookkeeping app for Android with optional encrypted WebDAV cloud backup and on-device AI.",
+  "scripts": {
+    "test:cloud": "node tests/cloud-backup.test.mjs",
+    "test": "npm run test:cloud"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

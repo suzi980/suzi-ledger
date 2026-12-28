@@ -1,0 +1,37 @@
+# Build output & local toolchain
+/build/
+/dist/
+/node_modules/
+*.class
+*.dex
+*.apk
+*.idsig
+*.log
+
+# NEVER commit signing material or local credentials
+*.keystore
+*.jks
+*.p12
+*.pfx
+keystore.properties
+.env
+.env.*
+nutstore-registration.json
+*credentials*.json
+*secret*.json
+
+# Personal data, exports, models, screenshots from a real phone
+*.gguf
+*.szbk
+*.bak
+/private/
+/local-backups/
+/screenshots-real-device/
+*.csv
+!tests/fixtures/*.csv
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
